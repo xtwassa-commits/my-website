@@ -1634,6 +1634,54 @@
       .hero-text h1 {
         letter-spacing: -1px
       }
+
+      /* Card Container Relative Position */
+      .fb-card {
+        position: relative;
+      }
+
+      /* Action Buttons (Edit / Delete) Styling */
+      .card-actions {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        display: flex;
+        gap: 5px;
+        z-index: 10;
+      }
+
+      .btn-action {
+        background: rgba(0, 0, 0, 0.7);
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 4px 8px;
+        border-radius: 4px;
+        font-size: 0.75rem;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      .btn-action.edit:hover {
+        background: #f39c12;
+        border-color: #f39c12;
+      }
+
+      .btn-action.delete:hover {
+        background: #e74c3c;
+        border-color: #e74c3c;
+      }
+
+      /* Preview Clear Button */
+      .fb-preview-clear {
+        background: #ff4d4d;
+        color: #fff;
+        border: none;
+        padding: 5px 10px;
+        border-radius: 4px;
+        margin-top: 5px;
+        cursor: pointer;
+        font-size: 0.8rem;
+      }
     }
   </style>
 </head>
@@ -1736,126 +1784,78 @@
         <div class="sec-line"></div>
       </div>
       <div class="grid-3">
-        <div class="card reveal" data-tilt><span class="free-tag">FREE</span>
+
+        <!-- Card 01 -->
+        <div class="card reveal" data-tilt>
+          <span class="free-tag">FREE</span>
           <div class="icon">📈</div>
           <h3>Trading Fundamentals</h3>
           <p>What trading really is, how crypto markets move, and everything you must know before placing your first
-            trade.</p><span class="card-num">01</span>
+            trade.</p>
+          <a href="YOUR_YOUTUBE_LINK_HERE" class="btn" target="_blank" rel="noopener noreferrer">Watch Video ➔</a>
+          <span class="card-num">01</span>
         </div>
-        <div class="card reveal d1" data-tilt><span class="free-tag">FREE</span>
+
+        <!-- Card 02 -->
+        <div class="card reveal d1" data-tilt>
+          <span class="free-tag">FREE</span>
           <div class="icon">🏛️</div>
           <h3>Binance History &amp; Setup</h3>
           <p>The story of the world's largest crypto exchange — plus how to create, verify and secure your own account.
-          </p><span class="card-num">02</span>
+          </p>
+          <a href="YOUR_YOUTUBE_LINK_HERE" class="btn" target="_blank" rel="noopener noreferrer">Watch Video ➔</a>
+          <span class="card-num">02</span>
         </div>
-        <div class="card reveal d2" data-tilt><span class="free-tag">FREE</span>
+
+        <!-- Card 03 -->
+        <div class="card reveal d2" data-tilt>
+          <span class="free-tag">FREE</span>
           <div class="icon">📊</div>
           <h3>TradingView Mastery</h3>
           <p>Master the #1 charting platform used by professional traders — from basic setup to advanced analysis tools.
-          </p><span class="card-num">03</span>
+          </p>
+          <a href="YOUR_YOUTUBE_LINK_HERE" class="btn" target="_blank" rel="noopener noreferrer">Watch Video ➔</a>
+          <span class="card-num">03</span>
         </div>
-        <div class="card reveal" data-tilt><span class="free-tag">FREE</span>
+
+        <!-- Card 04 -->
+        <div class="card reveal" data-tilt>
+          <span class="free-tag">FREE</span>
           <div class="icon">💹</div>
           <h3>Uptrend &amp; Downtrend</h3>
           <p>Learn to read market direction like a pro — spot trends early and know exactly when to enter and exit.</p>
+          <a href="YOUR_YOUTUBE_LINK_HERE" class="btn" target="_blank" rel="noopener noreferrer">Watch Video ➔</a>
           <span class="card-num">04</span>
         </div>
-        <div class="card reveal d1" data-tilt><span class="free-tag">FREE</span>
+
+        <!-- Card 05 -->
+        <div class="card reveal d1" data-tilt>
+          <span class="free-tag">FREE</span>
           <div class="icon">🕯️</div>
           <h3>Candlestick Basics</h3>
           <p>Decode candlestick patterns and price action to identify powerful buy and sell signals before the crowd.
-          </p><span class="card-num">05</span>
+          </p>
+          <a href="YOUR_YOUTUBE_LINK_HERE" class="btn" target="_blank" rel="noopener noreferrer">Watch Video ➔</a>
+          <span class="card-num">05</span>
         </div>
-        <div class="card reveal d2" data-tilt><span class="free-tag">FREE</span>
+
+        <!-- Card 06 -->
+        <div class="card reveal d2" data-tilt>
+          <span class="free-tag">FREE</span>
           <div class="icon">🛡️</div>
           <h3>Risk Management</h3>
           <p>The golden rules of capital protection — trade smart, control emotions, and never blow your account.</p>
+          <a href="YOUR_YOUTUBE_LINK_HERE" class="btn" target="_blank" rel="noopener noreferrer">Watch Video ➔</a>
           <span class="card-num">06</span>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ═══════════ STUDENT SUCCESS ═══════════ -->
-  <section class="section" id="success">
-    <div class="container">
-      <div class="sec-head reveal">
-        <span class="sec-tag">Student Success</span>
-        <h2>Real Students. Real Results.</h2>
-        <p>See what our students are achieving — genuine feedback and verified profits.</p>
-        <div class="sec-line"></div>
-      </div>
-
-      <!-- Feedback Cards Grid -->
-      <div class="success-grid" id="feedbackGrid">
-
-        <!-- Card 1: YouTube video + comment -->
-        <div class="fb-card reveal">
-          <div class="fb-media">
-            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="fb-body">
-            <div class="fb-stars">reccomended</div>
-            <p class="fb-comment">"~ ලක්ශ 6කට වඩා වැඩි ගානක් bank එකටම එක දවසින් ගත්ත අපේ student කෙනෙක්😎📈❤️"</p>
-            <div class="fb-author">
-              <div class="fb-avatar">K</div>
-              <div class="fb-author-info"><b></b><small>Premium Student</small></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 2: Screenshot image + comment -->
-        <div class="fb-card reveal d1">
-          <div class="fb-media-placeholder" id="slot2">
-            <span>📸</span>
-            <p></p>
-          </div>
-          <div class="fb-body">
-            <div class="fb-stars">reccomended</div>
-            <p class="fb-comment">"ඕනම ආයතනයක එක්කෙනෙක්ට හරි සුපිරි support එකක් service එකක් දුන්නොත් කවදාවත් ඒ
-              මනුස්සයා වැටෙන්නෙ නැ.
-
-              එතනින් එහාට ඒ මනුස්සයගෙ දියුණුව පේන අයත් තමන්ව ගොඩ දාන්න ඒ වගකීමක් තියන ආයතන වලට කාන්දමක් වගේ ඇදෙනව😍❤️‍🩹
-
-              අන්න ඒ වගේ විශාල පිරිසකට සුපිරිම service එකක් දෙන රජයේ ලියාපදිංචි වෙලා තියන අපේ Academy එක ඒ වගේ
-              ආයතනයක්😍❤️‍🩹📊
-
-              කිසිම කෙනෙක්ට දෙපාරක් නොහිතා බයක් සැකක් නැතුව ඇවිත් නිදහසෙ ඉගෙන ගන්න පුලුවන් තැනක් නිසයි මෙච්චර පිරිසක්
-              එන්නෙ වගේම ඒ එන හැමෝම ගොඩ යන්නෙත් ❤️‍🩹😁📊
-
-              තෝරගන්නවනම් පෞද්ගලිකවම recommend කරන තැන❤️‍🩹😍"</p>
-            <div class="fb-author">
-              <div class="fb-avatar">N</div>
-              <div class="fb-author-info"><b></b><small>Premium Student</small></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 3: Image + comment -->
-        <div class="fb-card reveal d2">
-          <div class="fb-media-placeholder">
-            <span>🏆</span>
-            <p</p>
-          </div>
-          <div class="fb-body">
-            <div class="fb-stars">reccomended</div>
-            <p class="fb-comment">"අවුරුදු 20ක් වෙද්දි තමන්ගෙ පලවෙනි වාහන සිහිනය හැබැවක් කරගත්ත student කෙනෙක් ❤️😊
-
-              Trading කරලා කාටද හරි ගියේ කියලා ගොඩක් අය ඇහුවා🙂
-
-              ඔන්න results📈💸💪🏻"</p>
-            <div class="fb-author">
-              <div class="fb-avatar">S</div>
-              <div class="fb-author-info"><b></b><small>Premium Student </small></div>
-            </div>
-          </div>
-        </div>
-
-      </div><!-- /feedbackGrid -->
 
 
 
-  </section>
 
   <!-- ═══════════ PREMIUM COURSE ═══════════ -->
   <section class="section alt" id="premium">
@@ -2280,7 +2280,6 @@
       setTimeout(() => { status.innerHTML = ''; }, 3500);
     }
   </script>
-  <P> dev by 078 271 0540 </p>
 </body>
 
 </html>
